@@ -21,3 +21,4 @@ Greetings Joerg
 
 Known Issues: 
 Some xifs files seem to capsule fits headers a bit differently. In such cases a error message will appear and you have to select another by clicking with the mouse.
+
