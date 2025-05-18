@@ -18,6 +18,8 @@ So far the most important things at this point.
 
 * You can of course open the program using command line parameters. This is probably the quickest way. I have also created a monolithic self-executing file for myself with pyinstaller installer. This is a little more practical but delays the starting of the program considerably. But everyone as they like it.
 
+Surely there are plenty of bugs in this. If someone wants to clean it up, you're welcome. What would be great if someone would like to create a port from python to c# or swift or whatever language to really create a high performance native version for MacOSX and Windows64x. Let me know if you do. 😃  
+
 Greetings Joerg
 
 **Known Issues:** 
