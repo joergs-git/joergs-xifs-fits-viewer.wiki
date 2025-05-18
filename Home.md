@@ -20,8 +20,10 @@ So far the most important things at this point.
 Greetings Joerg
 
 **Known Issues:** 
+
 a. Some xifs files seem to capsule fits headers a bit differently. In such cases a error message will appear and you have to select another by clicking with the mouse.
-b. Changing fits header parameters (e.g. Filter from H to O) works but doesn't not always properly yet in all cases. However it's any easy way to simply change those parameters for multiple files in ont thep. But don't trust it yet.
+
+b. Changing fits header parameters (e.g. Filter from H to O) works but doesn't not always properly yet in all cases. However it's any easy way to simply change those parameters for multiple files in ont thep. So better don't trust it yet.
 
 
 **Usage/Installation:**
