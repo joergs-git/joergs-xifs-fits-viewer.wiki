@@ -22,3 +22,13 @@ Greetings Joerg
 Known Issues: 
 Some xifs files seem to capsule fits headers a bit differently. In such cases a error message will appear and you have to select another by clicking with the mouse.
 
+
+**Usage/Installation:**
+
+1. Take the .py File (or copy&paste it) and place it on your computer 
+2. On the command line enter something like `/python joergs-xifs-viewer_gemini_rev9a.py` to start the application 
+
+or
+if you prefer a stand-alone file and just double click instead of entering you have to create a self-executable first. 
+e.g. by: `pyinstaller --onefile joergs-xifs-viewer_gemini_rev9a.py`
+
