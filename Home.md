@@ -1,6 +1,6 @@
 # The XIFS-FITS-VIEWER tool was born out of necessity. 
 
-I actually wanted to have a quick way to view headers in FITS files and to be able to adjust the classic main parameters (e.g. filters). Since I mainly work with XIFS files with Pixinsight, I realized that there are no tools at all that can display these images outside of PixInsight. Additionally I wanted a quick mouseless (keyboard based) way for tmy workflow of walking through the files of my nightly astro sessions. So I created a couple of keyboards shortcuts and now mouse-context-menus. There is also a little help window available with some hints.
+I actually wanted to have a quick way to view headers in FITS files and to be able to adjust the classic main parameters (e.g. filters). Since I mainly work with XIFS files with Pixinsight, I realized that there are no tools at all that can display these images outside of PixInsight. Additionally I wanted a quick mouseless (keyboard based) way for tmy workflow of walking through the files of my nightly astro sessions. So I created a couple of keyboards shortcuts and no mouse-context-menus. There is also a little help window available with some hints.
 
 In the course of the first implementations, a few little things came into play that support my workflow in the initial and pre-selection of captured astrophotographic image files. support. So in the end it was a bit more than just changing Fitz headers and displaying X IFS files.
 
